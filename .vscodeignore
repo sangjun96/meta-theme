@@ -1,0 +1,8 @@
+.vscode/**
+.vscode-test/**
+.git/**
+.gitignore
+.DS_Store
+*.vsix
+images/preview-*.png
+images/palette.png

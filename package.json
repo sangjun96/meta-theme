@@ -1,0 +1,47 @@
+{
+  "name": "meta-dark-theme",
+  "displayName": "Meta Dark",
+  "description": "True-black OLED dark theme with electric blue accents and crisp, high-contrast syntax highlighting.",
+  "version": "1.0.0",
+  "publisher": "sangjun96",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "meta",
+    "dark",
+    "black",
+    "oled",
+    "high contrast",
+    "blue",
+    "minimal",
+    "color theme",
+    "theme"
+  ],
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sangjun96/meta-theme.git"
+  },
+  "homepage": "https://github.com/sangjun96/meta-theme#readme",
+  "bugs": {
+    "url": "https://github.com/sangjun96/meta-theme/issues"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Meta Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/meta-dark-color-theme.json"
+      }
+    ]
+  }
+}
